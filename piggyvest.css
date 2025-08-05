@@ -1,0 +1,51 @@
+body {background-color:rgb(241, 241, 241)}
+
+ul {list-style-type: none;
+    margin-top: 4%; 
+    margin-bottom: 15%;
+    position: static}
+
+li {display: inline;
+    font-size:x-large;
+    padding-left: 3%;}
+
+li a {text-decoration: none;
+     color:rgb(72, 72, 88); }
+
+img {border-radius: 40%;
+     width: 15%;}
+
+#one {float:left;
+     color: rgb(8, 8, 8);
+     padding-left:3%; 
+     font-size: 200%;
+     margin-top: -0.4%}
+     
+#two {margin-left: 10%;
+    margin-top:3%;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding:1%;
+    background-color: white;
+    color:black}
+
+#three {border-radius: 10px;
+     border: 1px solid black;
+     padding:1%; 
+     background-color: black;}
+
+#four {border-radius: 30px; 
+    border: 1px solid black;
+    padding:1%;
+    margin-left: 5%;
+    color: white;
+    background-color: rgb(74, 74, 148); }
+
+#five {font-size: 300%;margin-left: 5%}
+#six {font-size:150%;margin-left: 5%}
+.seven {border: 1px solid black;
+      border-radius: 10px;
+      padding:1%;color:white; 
+       background-color: black;}
+#seven {margin-left: 5%}
+#eight {margin-left: 2%}
